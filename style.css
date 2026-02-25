@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+/* Accessibility: skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 10px;
+  padding: 10px 12px;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  z-index: 999;
+}
+.skip-link:focus {
+  left: 10px;
+}
+
+#wrapper {
+  width: min(960px, 95%);
+  margin: 0 auto;
+}
+
+header {
+  padding: 18px 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+header h1 {
+  margin: 0;
+}
+
+.tagline {
+  margin: 6px 0 0;
+  color: #555;
+  font-size: 14px;
+}
+
+nav {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0b57d0;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.sep {
+  margin: 0 6px;
+  color: #888;
+}
+
+#homehero {
+  height: 280px;
+  border: 1px solid #ccc;
+  margin: 12px 0;
+  background: #f3f3f3;
+}
+
+main {
+  padding: 10px;
+}
+
+/* Text helper */
+.muted {
+  margin-top: 6px;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Updated contact info box (matches new index.html) */
+#contactinfo {
+  margin-top: 14px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  width: fit-content;
+}
+
+/* Form styling */
+.contact-form {
+  margin-top: 10px;
+  max-width: 520px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+  color: #222;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #0b57d0;
+  outline-offset: 2px;
+  border-color: #0b57d0;
+}
+
+.contact-form button {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0b57d0;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  opacity: 0.92;
+}
+
+.external {
+  margin-top: 12px;
+}
+
+footer {
+  margin-top: 18px;
+  padding: 12px 10px;
+  border-top: 1px solid #ccc;
+  color: #555;
+}
